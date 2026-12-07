@@ -1,4 +1,4 @@
-# MDFX Editor (versión HTML)
+# Schnusky MDFX Editor for OBS (versión HTML)
 
 Editor visual para diseñar overlays de **Markdown animado** en OBS Studio: capas de texto que se
 arrastran sobre un lienzo transparente, con títulos que ondulan, cambian de color o brillan. El
@@ -21,7 +21,7 @@ versión nativa, sin navegador, es [Markdown FX](https://github.com/hjmeneses/ma
 
 1. Clona o descarga este repo.
 2. En OBS: **Docks → Docks de navegador personalizados**. Nombre `MDFX` y URL
-   `file:///C:/ruta/a/obs-markdown-fx/index.html`.
+   `file:///C:/ruta/a/schnusky-markdown-fx/index.html`.
 3. En el dock presiona **⚙**, escribe la contraseña del WebSocket si tiene, y **Conectar**.
    Con *Recordar en este equipo* queda guardada en el almacenamiento local del dock.
 
@@ -133,7 +133,7 @@ It is the first version of the MDFX project: the HTML version, which uses Exeldr
 ### Installation
 
 1. Clone or download this repo.
-2. In OBS: **Docks → Custom Browser Docks**. Name `MDFX` and URL `file:///C:/path/to/obs-markdown-fx/index.html`.
+2. In OBS: **Docks → Custom Browser Docks**. Name `MDFX` and URL `file:///C:/path/to/schnusky-markdown-fx/index.html`.
 3. In the dock press **⚙**, type the WebSocket password if it has one, and **Connect** (*Conectar*). With *Remember on this computer* (*Recordar en este equipo*) it is saved in the dock's local storage.
 
 The dock is narrow by default; undock it and make it bigger to work comfortably. In a narrow dock the panels stack below the canvas.
